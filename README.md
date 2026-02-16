@@ -1,20 +1,28 @@
 <p align='center'><img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/33e1fccd-d5dc-4f20-aa9c-c0f1cc7a0b9a' width="50" /><img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/3a8dcc81-fb83-43a6-a012-a78fdfc53525' width="50" /><img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/75517a8e-6e19-495f-bdeb-e29f89855ac8' width="70" height="70"/><img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/be799f59-87ef-47d5-a427-0d78754f7e82' width="50" /></p>
 <h1 align='center'>Mario Jumping Rope</h1>
 
-<div align='center'> Play here: https://mariojumpingrope.netlify.app/ </div>
+<p align="center"> <a href="https://mariojumpingrope.netlify.app/"><strong>▶ Play the Game</strong></a> </p>
 
-### Frames
-<div align='center'>
-<video src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/583d8df1-c155-4299-9e68-daa6db293abf' />
-</div>
+### 📌 About the Project
 
-### Screens
-- Home
+Mario Jumping Rope is a browser-based arcade game inspired by classic jump-rope mini games.
+Players must time their jumps correctly to avoid the rope and progress through multiple levels.
+
+The game features increasing difficulty, animated characters inspired by the Mario universe, and interactive win/lose states.
+
+Built entirely with frontend technologies, this project focuses on animation timing, state management, and user interaction using React.
+
+### 🎮 Gameplay Preview
+<div align="center"> <video src="https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/583d8df1-c155-4299-9e68-daa6db293abf" /> </div>
+
+### 🖼️ Screens
+- 🏠 Home
 <img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/b68be87e-8773-4058-b58f-46f6a1259186' width="450" />
 
-- How To Play
+- 📖 How To Play
 <img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/5f89db57-1501-4d46-8715-e8cf0e73a667' width="450"/>
 
+#### 🎯Levels
 - Phase One
 <img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/3015beed-c190-40e6-9536-b31b4ede5fb2' width="450"/>
 
@@ -27,6 +35,7 @@
 - Phase Four
 <img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/0d83229b-9ff5-433b-99f0-e5aab082cdba' width="450"/>
 
+#### 💥 Game States
 - Failure
 <img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/43478531-271b-488d-9a90-028ae40e7b6c' width="450"/>
 
@@ -39,16 +48,24 @@
 - Game Over
 <img src='https://github.com/IsabelleFrederico/Mario_jamping_rope/assets/77753437/4e7b3518-f319-4da9-8c86-d90041d88921' width="450"/>
 
+### 🚀 Features
+🕹️ Jump timing mechanics <br>
+🎮 Multiple progressive levels <br>
+💥 Win and lose states <br>
+🎨 Character animations <br>
+🔄 Phase transition logic <br>
+📱 Playable directly in the browser <br>
 
-### Tools
-- React
-- React Hook
-- JavaScript
-- CSS
-- Styled Component
-- Canva
+### 🛠️ Technologies Used
 
-### Integrantes
+React
+React Hooks
+JavaScript (ES6+)
+CSS
+Styled Components
+Canva (graphic assets)
+
+### 👩‍💻 Author
 <table>
   <tr style="border: none;">
     <td align="center"><a href="https://github.com/IsabelleFrederico"><img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/u/77753437?v=4" width="100px;" alt=""/><br /><sub><b>Isabelle Frederico</b></sub></a><br />
@@ -56,10 +73,11 @@
 </table>
 
 
-### References
+### Assets & References
 
-Original Game: https://yombie.com/game/pucca-jumping-rope
+Original Game Inspiration: https://yombie.com/game/pucca-jumping-rope
 
+Character Assets Sources:
 Mario front: https://mundosupermariobros.fandom.com/es/wiki/Mario_Bros
 <br />
 Mario falling: https://www.deviantart.com/nibroc-rock/art/Mario-Sad-869144312
